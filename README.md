@@ -1,2 +1,2 @@
 # AugmentedSentience
-AI Engineering &amp; Development
+AI Engineering &amp; Full-Stack Development
